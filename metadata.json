@@ -1,0 +1,5 @@
+{
+  "name": "Sleek Snake",
+  "description": "A modern, minimalist, and sophisticated implementation of the classic Snake game, built with React and Tailwind CSS. It features smooth animations, a clean UI, and responsive controls for both desktop and mobile.",
+  "requestFramePermissions": []
+}
